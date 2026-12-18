@@ -23,6 +23,14 @@
       "source_organization": "arXiv",
       "retrieval_date": "2026-10-08",
       "sha256": "f035d5944f7e8fb42b828b6c23a720692111cceaa4505beda98fa8dc533a0992"
+    },
+    {
+      "citation_key": "kuang2025timprmverifyingmultimodalreasoning",
+      "file": "_bibliography/2511.22998.bib",
+      "source_url": "https://arxiv.org/bibtex/2511.22998",
+      "source_organization": "arXiv",
+      "retrieval_date": "2026-12-18",
+      "sha256": "0f7183b92fd6ceacdb2ec075343653f5e0b32c1d64bfe5fd1f240c347cbce748"
     }
   ],
   "figures": [
